@@ -94,7 +94,6 @@
 .hci-iterations dd { margin: 6px 0 0; color: var(--muted); }
 .hci .hci-mobile-figure img { width: min(100%, 195px); height: auto; }
 .hci .hci-final-image { max-width: 850px; margin-block: 24px; }
-.hci-source { font-size: .88rem; margin-top: 24px; }
 .hci footer { margin-top: 42px; padding-block: 40px; }
 @media (max-width: 760px) {
   .hci-hero, .hci-grid { grid-template-columns: 1fr; }

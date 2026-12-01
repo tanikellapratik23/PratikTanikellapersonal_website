@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A UX case study by Pratik Tanikella on Team 7’s Gates N Fences redesign for ITIS 4390.">
+  <meta name="theme-color" content="#071b15">
+  <title>Gates N Fences UX Redesign | Pratik Tanikella</title>
+  <link rel="icon" href="newfav.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="itis-4390.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="hci">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Pratik Tanikella, home"><span class="brand-mark"><img src="img1.jpeg" alt=""></span><span>Pratik Tanikella</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#work">Work</a><a href="index.html#experience">Experience</a><a href="index.html#teaching">Teaching</a><a href="index.html#research">Research</a><a href="index.html#about">About</a><a href="itis-4390.html" aria-current="page">Portfolio Project for ITIS 4390</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <header class="hci-hero">
+      <div>
+        <p class="kicker">ITIS 4390 · Team 7 · UX case study</p>
+        <h1>Gates N Fences redesign</h1>
+        <p class="lede">We reorganized a dense product catalog around the tasks shoppers came to do: find a gate or fence, check the cost, and get help with an order.</p>
+        <div class="hci-actions">
+          <a class="button primary" href="https://ss57-gg.github.io/IntDesignTeam7/">Explore the live redesign</a>
+          <a class="button ghost" href="https://github.com/ss57-gg/IntDesignTeam7">Team GitHub repository</a>
+        </div>
+      </div>
+      <figure>
+        <a href="assets/gates-n-fences/final-home.jpg"><img src="assets/gates-n-fences/final-home.jpg" alt="Redesigned homepage with four catalog categories, a search bar, and a Shop Gates button" width="1172" height="720"></a>
+        <figcaption>The deployed classroom prototype. The header gives browsing, search, and the cart distinct places.</figcaption>
+      </figure>
+    </header>
+
+    <nav class="hci-jump" aria-label="On this page">
+      <a href="#problem">Original site</a><a href="#process">Design process</a><a href="#testing">Usability testing</a><a href="#iterations">Iterations</a><a href="#final">Final design</a>
+    </nav>
+
+    <section class="hci-section" aria-labelledby="role">
+      <h2 id="role">My contribution</h2>
+      <p>I evaluated the original site against two Nielsen heuristics, focusing on whether labels matched shoppers’ language and whether the menu made options recognizable. I facilitated usability testing and documented hesitation between category links and search. I also contributed the shared navigation across the prototype pages, including the home link, product categories, search and cart entry points, and the mobile menu structure. Team 7 collaborated on the broader design, testing, revisions, and implementation.</p>
+    </section>
+
+    <section class="hci-section" id="problem">
+      <p class="kicker">Assignment 2 · Heuristic critique</p>
+      <h2>The original site made browsing harder than it needed to be</h2>
+      <p>The <a href="https://gatesnfences.com/">original Gates N Fences site</a> put a long menu beside dense product information on a textured background. A shopper unfamiliar with the catalog had to interpret labels such as “Fencing” and “Fencing_2,” distinguish brand names from product categories, and work out why some links led to a sister site.</p>
+      <div class="hci-grid">
+        <figure>
+          <a href="assets/gates-n-fences/audit-1-1.jpg"><img src="assets/gates-n-fences/audit-1-1.jpg" alt="Original homepage with a long red sidebar, dense copy and a textured background" loading="lazy"></a>
+          <figcaption>Before · Original homepage captured for the heuristic critique. The sidebar and dense copy compete for attention.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/gates-n-fences/final-home.jpg"><img src="assets/gates-n-fences/final-home.jpg" alt="Redesigned homepage with grouped catalog links, a prominent call to action and featured products" loading="lazy"></a>
+          <figcaption>After · The live redesign groups top-level categories and gives the main shopping action a clear place in the page hierarchy.</figcaption>
+        </figure>
+      </div>
+      <div class="hci-grid hci-notes">
+        <article><h3>Match the language shoppers use</h3><p>I flagged terms such as “Wholesale Catalog” and unexplained sister-site links. Familiar product names give customers a clearer idea of what they will find before they click.</p></article>
+        <article><h3>Make options recognizable</h3><p>I flagged similar labels and unfamiliar brand names. Four visible category links and labeled product images help shoppers recognize a route without remembering a brand or deciphering a menu.</p></article>
+        <article><h3>Keep patterns consistent</h3><p>Layouts, colors, and image sizes varied across the original pages. A shared header and repeatable product layouts let visitors apply what they learned on one page to the next.</p></article>
+        <article><h3>Reduce visual noise and form ambiguity</h3><p>The team flagged competing graphics, hard-to-read text, and a contact form with misaligned fields. We planned simpler typography, clearer grouping, and explicit labels to make scanning and form entry easier.</p></article>
+      </div>
+    </section>
+
+    <section class="hci-section" id="process">
+      <p class="kicker">Assignments 3 and 7 · Sketches and flows</p>
+      <h2>We sketched the shopping journey before building it</h2>
+      <p>Our concept goals were to reduce clutter, make product types easier to find, make text easier to scan, and clarify order costs and support. We sketched the home, catalog, cart, contact, and mobile screens on paper, then connected screens into three flows.</p>
+      <ol class="hci-flows">
+        <li><strong>Desktop browsing</strong> Open Gates, review options, and check the cart total.</li>
+        <li><strong>Mobile support</strong> Move from the mobile cart summary to the contact form.</li>
+        <li><strong>Product search</strong> Open suggestions or enter a specific search term.</li>
+      </ol>
+      <div class="hci-grid">
+        <figure>
+          <a href="assets/gates-n-fences/paper-sketch.jpg"><img src="assets/gates-n-fences/paper-sketch.jpg" alt="Hand-drawn wireframe arranging navigation and product blocks" loading="lazy"></a>
+          <figcaption>Paper sketch · Early exploration of how much space navigation and product content needed.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/gates-n-fences/flow-image5.jpg"><img src="assets/gates-n-fences/flow-image5.jpg" alt="Digital wireframe showing search suggestions over a gate catalog" loading="lazy"></a>
+          <figcaption>Digital flow · Search suggestions give shoppers another way into the catalog when they know what they want.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="hci-section" id="testing">
+      <p class="kicker">Assignments 4 and 6 · Formative testing</p>
+      <h2>Successful tasks still revealed hesitation</h2>
+      <p>Early sessions used low-fidelity screens and asked participants to point out what they would do. The notes describe hesitation around returning home, recognizing the cart, understanding product dropdowns, and finding the contact form’s submit button. Unlabeled homepage placeholders also needed explanation.</p>
+      <p>In a later round, four recorded sessions used think-aloud tasks. Participants browsed fences and gates, found a cart total, located the contact form for an installation question, and looked for help with an order. We tracked navigation, wrong turns, hesitation, completion, and facilitator help.</p>
+      <aside class="hci-result">
+        <strong>16 of 16 tasks marked complete</strong>
+        <p>Four sessions with four tasks each. The log includes wrong turns and facilitator assistance on one contact task. These are observations from the wireframes and provide no measured comparison against the original site.</p>
+      </aside>
+    </section>
+
+    <section class="hci-section" id="iterations">
+      <p class="kicker">Assignment 6 · Revision rationale</p>
+      <h2>We turned recurring confusion into design changes</h2>
+      <dl class="hci-iterations">
+        <div><dt>Support links were hard to predict</dt><dd>Participants questioned what “Quick Links” contained. We designed direct Contact and FAQ labels so people could choose a destination with confidence. The deployed homepage exposes Contact Us in its footer.</dd></div>
+        <div><dt>The cart competed with search</dt><dd>Participants hesitated between search and the cart. We kept the cart in the familiar top-right area, proposed stronger spacing and an item-count badge in the revised wireframes, and gave the cart its own control in the live header.</dd></div>
+        <div><dt>Shoppers hesitated between search and categories</dt><dd>In my session, the participant asked whether to use the fence link in the main navigation. Other sessions surfaced similar uncertainty. We grouped the four category links in their own row, with a dedicated Shop Gates entry point on the final homepage.</dd></div>
+      </dl>
+      <div class="hci-grid">
+        <figure>
+          <a href="assets/gates-n-fences/flow-image3.jpg"><img src="assets/gates-n-fences/flow-image3.jpg" alt="Desktop cart wireframe with line items and an order summary" loading="lazy"></a>
+          <figcaption>Desktop cart flow · Item and cost information is grouped into a dedicated order summary.</figcaption>
+        </figure>
+        <figure class="hci-mobile-figure">
+          <a href="assets/gates-n-fences/revision-6-1.jpg"><img src="assets/gates-n-fences/revision-6-1.jpg" alt="Revised mobile cart wireframe with a visible Contact Us and FAQ strip" loading="lazy"></a>
+          <figcaption>Revised mobile wireframe · Contact and FAQ are explicitly named below the cart summary.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="hci-section" id="final">
+      <p class="kicker">Final product</p>
+      <h2>A catalog organized around shopping tasks</h2>
+      <p>The deployed prototype uses familiar category names, a consistent header, and labeled product cards. The Gates page keeps the same search, cart, and category navigation as the homepage. Shoppers can move between categories and recognize the controls from one page to the next.</p>
+      <figure class="hci-final-image">
+        <a href="assets/gates-n-fences/final-gates.jpg"><img src="assets/gates-n-fences/final-gates.jpg" alt="Live Gates page with the shared navigation and three labeled driveway gate products" width="1172" height="720" loading="lazy"></a>
+        <figcaption>Live Gates page · Repeating the header preserves orientation, while photos and labels make product options easy to distinguish.</figcaption>
+      </figure>
+      <p>My takeaway is that task completion alone can hide an unclear interface. Watching where someone pauses or asks for confirmation helped us decide which labels, controls, and page regions needed more attention.</p>
+      <div class="hci-actions">
+        <a class="button primary" href="https://ss57-gg.github.io/IntDesignTeam7/">Open the live redesign</a>
+        <a class="button ghost" href="https://github.com/ss57-gg/IntDesignTeam7">Team GitHub repository</a>
+      </div>
+      <p class="hci-source">Project evidence comes from the team’s heuristic critique (Assignment 2), design concept and sketches (Assignment 3), usability notes (Assignment 4), task log and revisions (Assignment 6), and prototype flows (Assignment 7). The course reflection <cite>Why HCI Matters</cite> informed the emphasis on consistency and learnability.</p>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><a class="button ghost" href="index.html#work">Back to selected work</a><span>© <span id="year"></span> Pratik Tanikella</span></div></footer>
+</body>
+</html>

@@ -20,3 +20,9 @@
 @media (901px <= width <= 1050px) {
   .nav-links { gap: 16px; }
 }
+
+.browser-frame > .hci-project-preview {
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}

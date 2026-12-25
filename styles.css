@@ -26,3 +26,40 @@
   aspect-ratio: auto;
   object-fit: contain;
 }
+
+.heair-publication {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.heair-publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.heair-publication-meta .project-label { margin: 0; }
+.heair-publication-status {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.heair-publication h4 {
+  margin: 10px 0 8px;
+  font: 800 19px/1.25 Manrope, sans-serif;
+}
+.heair-publication-venue {
+  margin: 0;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.heair-publication-description {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
